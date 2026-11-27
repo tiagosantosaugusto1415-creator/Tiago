@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel MOD</title>
+<style>
+body {
+  background: #090909;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+}
+#painel {
+  background: #171717;
+  border: 1px solid #00ff88;
+  border-radius: 15px;
+  padding: 20px;
+  width: 270px;
+  margin: 70px auto;
+  display: none;
+}
+button {
+  background: #00cc77;
+  color: black;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  margin: 8px;
+  font-weight: bold;
+}
+#flutuante {
+  position: fixed;
+  right: 15px;
+  top: 45%;
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+}
+input { width: 90%; }
+</style>
+</head>
+<body>
+
+<button id="flutuante" onclick="abrir()">MOD</button>
+
+<div id="painel">
+  <h2>PAINEL MOD</h2>
+  <p>Aimbot (visual)</p>
+  <button onclick="alternar(this)">OFF</button>
+
+  <p>Precisão (visual)</p>
+  <button onclick="alternar(this)">OFF</button>
+
+  <p>FOV</p>
+  <input type="range" min="1" max="360" value="90">
+
+  <p>Sensibilidade</p>
+  <input type="range" min="1" max="100" value="50">
+
+  <br>
+  <button onclick="fechar()">FECHAR</button>
+</div>
+
+<script>
+function abrir() {
+  document.getElementById("painel").style.display = "block";
+}
+function fechar() {
+  document.getElementById("painel").style.display = "none";
+}
+function alternar(botao) {
+  botao.innerText =
+    botao.innerText === "OFF" ? "ON" : "OFF";
+}
+</script>
+
+</body>
+</html>
+
